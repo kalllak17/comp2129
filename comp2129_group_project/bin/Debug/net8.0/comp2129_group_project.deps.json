@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "comp2129_group_project/1.0.0": {
+        "runtime": {
+          "comp2129_group_project.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "comp2129_group_project/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

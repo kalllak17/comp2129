@@ -1,0 +1,189 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kalll\\source\\repos\\comp2129_group_project\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{35FDF735-41ED-403A-AE81-85FFEA8931C4}|comp2129_group_project\\comp2129_group_project.csproj|c:\\users\\kalll\\source\\repos\\comp2129_group_project\\comp2129_group_project\\flightmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35FDF735-41ED-403A-AE81-85FFEA8931C4}|comp2129_group_project\\comp2129_group_project.csproj|solutionrelative:comp2129_group_project\\flightmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35FDF735-41ED-403A-AE81-85FFEA8931C4}|comp2129_group_project\\comp2129_group_project.csproj|c:\\users\\kalll\\source\\repos\\comp2129_group_project\\comp2129_group_project\\flight.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35FDF735-41ED-403A-AE81-85FFEA8931C4}|comp2129_group_project\\comp2129_group_project.csproj|solutionrelative:comp2129_group_project\\flight.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35FDF735-41ED-403A-AE81-85FFEA8931C4}|comp2129_group_project\\comp2129_group_project.csproj|c:\\users\\kalll\\source\\repos\\comp2129_group_project\\comp2129_group_project\\bookingmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35FDF735-41ED-403A-AE81-85FFEA8931C4}|comp2129_group_project\\comp2129_group_project.csproj|solutionrelative:comp2129_group_project\\bookingmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35FDF735-41ED-403A-AE81-85FFEA8931C4}|comp2129_group_project\\comp2129_group_project.csproj|c:\\users\\kalll\\source\\repos\\comp2129_group_project\\comp2129_group_project\\customermanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35FDF735-41ED-403A-AE81-85FFEA8931C4}|comp2129_group_project\\comp2129_group_project.csproj|solutionrelative:comp2129_group_project\\customermanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35FDF735-41ED-403A-AE81-85FFEA8931C4}|comp2129_group_project\\comp2129_group_project.csproj|c:\\users\\kalll\\source\\repos\\comp2129_group_project\\comp2129_group_project\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35FDF735-41ED-403A-AE81-85FFEA8931C4}|comp2129_group_project\\comp2129_group_project.csproj|solutionrelative:comp2129_group_project\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35FDF735-41ED-403A-AE81-85FFEA8931C4}|comp2129_group_project\\comp2129_group_project.csproj|c:\\users\\kalll\\source\\repos\\comp2129_group_project\\comp2129_group_project\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35FDF735-41ED-403A-AE81-85FFEA8931C4}|comp2129_group_project\\comp2129_group_project.csproj|solutionrelative:comp2129_group_project\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35FDF735-41ED-403A-AE81-85FFEA8931C4}|comp2129_group_project\\comp2129_group_project.csproj|c:\\users\\kalll\\source\\repos\\comp2129_group_project\\comp2129_group_project\\airlinecoordinator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35FDF735-41ED-403A-AE81-85FFEA8931C4}|comp2129_group_project\\comp2129_group_project.csproj|solutionrelative:comp2129_group_project\\airlinecoordinator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35FDF735-41ED-403A-AE81-85FFEA8931C4}|comp2129_group_project\\comp2129_group_project.csproj|c:\\users\\kalll\\source\\repos\\comp2129_group_project\\comp2129_group_project\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35FDF735-41ED-403A-AE81-85FFEA8931C4}|comp2129_group_project\\comp2129_group_project.csproj|solutionrelative:comp2129_group_project\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35FDF735-41ED-403A-AE81-85FFEA8931C4}|comp2129_group_project\\comp2129_group_project.csproj|c:\\users\\kalll\\source\\repos\\comp2129_group_project\\comp2129_group_project\\utility.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35FDF735-41ED-403A-AE81-85FFEA8931C4}|comp2129_group_project\\comp2129_group_project.csproj|solutionrelative:comp2129_group_project\\utility.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35FDF735-41ED-403A-AE81-85FFEA8931C4}|comp2129_group_project\\comp2129_group_project.csproj|c:\\users\\kalll\\source\\repos\\comp2129_group_project\\comp2129_group_project\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35FDF735-41ED-403A-AE81-85FFEA8931C4}|comp2129_group_project\\comp2129_group_project.csproj|solutionrelative:comp2129_group_project\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\kalll\\source\\repos\\comp2129_group_project\\comp2129_group_project\\Program.cs",
+              "RelativeDocumentMoniker": "comp2129_group_project\\Program.cs",
+              "ToolTip": "C:\\Users\\kalll\\source\\repos\\comp2129_group_project\\comp2129_group_project\\Program.cs",
+              "RelativeToolTip": "comp2129_group_project\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA8AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-09T14:01:31.403Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BookingManager.cs",
+              "DocumentMoniker": "C:\\Users\\kalll\\source\\repos\\comp2129_group_project\\comp2129_group_project\\BookingManager.cs",
+              "RelativeDocumentMoniker": "comp2129_group_project\\BookingManager.cs",
+              "ToolTip": "C:\\Users\\kalll\\source\\repos\\comp2129_group_project\\comp2129_group_project\\BookingManager.cs",
+              "RelativeToolTip": "comp2129_group_project\\BookingManager.cs",
+              "ViewState": "AgIAALkAAAAAAAAAAAAwwOoAAABsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-10T18:50:12.469Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FlightManager.cs",
+              "DocumentMoniker": "C:\\Users\\kalll\\source\\repos\\comp2129_group_project\\comp2129_group_project\\FlightManager.cs",
+              "RelativeDocumentMoniker": "comp2129_group_project\\FlightManager.cs",
+              "ToolTip": "C:\\Users\\kalll\\source\\repos\\comp2129_group_project\\comp2129_group_project\\FlightManager.cs",
+              "RelativeToolTip": "comp2129_group_project\\FlightManager.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAswKcAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-10T18:22:22.189Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Flight.cs",
+              "DocumentMoniker": "C:\\Users\\kalll\\source\\repos\\comp2129_group_project\\comp2129_group_project\\Flight.cs",
+              "RelativeDocumentMoniker": "comp2129_group_project\\Flight.cs",
+              "ToolTip": "C:\\Users\\kalll\\source\\repos\\comp2129_group_project\\comp2129_group_project\\Flight.cs",
+              "RelativeToolTip": "comp2129_group_project\\Flight.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAmwIIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-09T14:06:06.505Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Booking.cs",
+              "DocumentMoniker": "C:\\Users\\kalll\\source\\repos\\comp2129_group_project\\comp2129_group_project\\Booking.cs",
+              "RelativeDocumentMoniker": "comp2129_group_project\\Booking.cs",
+              "ToolTip": "C:\\Users\\kalll\\source\\repos\\comp2129_group_project\\comp2129_group_project\\Booking.cs",
+              "RelativeToolTip": "comp2129_group_project\\Booking.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAswGoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-09T14:09:13.447Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\kalll\\source\\repos\\comp2129_group_project\\comp2129_group_project\\Customer.cs",
+              "RelativeDocumentMoniker": "comp2129_group_project\\Customer.cs",
+              "ToolTip": "C:\\Users\\kalll\\source\\repos\\comp2129_group_project\\comp2129_group_project\\Customer.cs",
+              "RelativeToolTip": "comp2129_group_project\\Customer.cs",
+              "ViewState": "AgIAAFMAAAAAAAAAAAA9wKkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-09T14:01:52.175Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Menu.cs",
+              "DocumentMoniker": "C:\\Users\\kalll\\source\\repos\\comp2129_group_project\\comp2129_group_project\\Menu.cs",
+              "RelativeDocumentMoniker": "comp2129_group_project\\Menu.cs",
+              "ToolTip": "C:\\Users\\kalll\\source\\repos\\comp2129_group_project\\comp2129_group_project\\Menu.cs",
+              "RelativeToolTip": "comp2129_group_project\\Menu.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAIwDcAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-19T23:43:56.439Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CustomerManager.cs",
+              "DocumentMoniker": "C:\\Users\\kalll\\source\\repos\\comp2129_group_project\\comp2129_group_project\\CustomerManager.cs",
+              "RelativeDocumentMoniker": "comp2129_group_project\\CustomerManager.cs",
+              "ToolTip": "C:\\Users\\kalll\\source\\repos\\comp2129_group_project\\comp2129_group_project\\CustomerManager.cs",
+              "RelativeToolTip": "comp2129_group_project\\CustomerManager.cs",
+              "ViewState": "AgIAAHMAAAAAAAAAAAA/wPcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-10T17:58:36.648Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AirlineCoordinator.cs",
+              "DocumentMoniker": "C:\\Users\\kalll\\source\\repos\\comp2129_group_project\\comp2129_group_project\\AirlineCoordinator.cs",
+              "RelativeDocumentMoniker": "comp2129_group_project\\AirlineCoordinator.cs",
+              "ToolTip": "C:\\Users\\kalll\\source\\repos\\comp2129_group_project\\comp2129_group_project\\AirlineCoordinator.cs",
+              "RelativeToolTip": "comp2129_group_project\\AirlineCoordinator.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAkwPkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-11T22:29:48.403Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Utility.cs",
+              "DocumentMoniker": "C:\\Users\\kalll\\source\\repos\\comp2129_group_project\\comp2129_group_project\\Utility.cs",
+              "RelativeDocumentMoniker": "comp2129_group_project\\Utility.cs",
+              "ToolTip": "C:\\Users\\kalll\\source\\repos\\comp2129_group_project\\comp2129_group_project\\Utility.cs",
+              "RelativeToolTip": "comp2129_group_project\\Utility.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-14T00:38:07.535Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

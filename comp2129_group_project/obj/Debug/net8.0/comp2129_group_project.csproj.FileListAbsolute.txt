@@ -1,0 +1,14 @@
+C:\Users\kalll\source\repos\comp2129_group_project\comp2129_group_project\bin\Debug\net8.0\comp2129_group_project.exe
+C:\Users\kalll\source\repos\comp2129_group_project\comp2129_group_project\bin\Debug\net8.0\comp2129_group_project.deps.json
+C:\Users\kalll\source\repos\comp2129_group_project\comp2129_group_project\bin\Debug\net8.0\comp2129_group_project.runtimeconfig.json
+C:\Users\kalll\source\repos\comp2129_group_project\comp2129_group_project\bin\Debug\net8.0\comp2129_group_project.dll
+C:\Users\kalll\source\repos\comp2129_group_project\comp2129_group_project\bin\Debug\net8.0\comp2129_group_project.pdb
+C:\Users\kalll\source\repos\comp2129_group_project\comp2129_group_project\obj\Debug\net8.0\comp2129_group_project.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kalll\source\repos\comp2129_group_project\comp2129_group_project\obj\Debug\net8.0\comp2129_group_project.AssemblyInfoInputs.cache
+C:\Users\kalll\source\repos\comp2129_group_project\comp2129_group_project\obj\Debug\net8.0\comp2129_group_project.AssemblyInfo.cs
+C:\Users\kalll\source\repos\comp2129_group_project\comp2129_group_project\obj\Debug\net8.0\comp2129_group_project.csproj.CoreCompileInputs.cache
+C:\Users\kalll\source\repos\comp2129_group_project\comp2129_group_project\obj\Debug\net8.0\comp2129_group_project.dll
+C:\Users\kalll\source\repos\comp2129_group_project\comp2129_group_project\obj\Debug\net8.0\refint\comp2129_group_project.dll
+C:\Users\kalll\source\repos\comp2129_group_project\comp2129_group_project\obj\Debug\net8.0\comp2129_group_project.pdb
+C:\Users\kalll\source\repos\comp2129_group_project\comp2129_group_project\obj\Debug\net8.0\comp2129_group_project.genruntimeconfig.cache
+C:\Users\kalll\source\repos\comp2129_group_project\comp2129_group_project\obj\Debug\net8.0\ref\comp2129_group_project.dll
